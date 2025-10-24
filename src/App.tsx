@@ -1,7 +1,12 @@
 import "./App.css";
+import { InitialScreen } from "./components/InitialScreen/InitialScreen";
 
 function App() {
-  return <>hello</>;
+  return (
+    <>
+      <InitialScreen />
+    </>
+  );
 }
 
 export default App;
